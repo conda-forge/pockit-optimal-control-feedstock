@@ -1,5 +1,5 @@
 context:
-  version: "0.1.1"
+  version: "0.1.2"
   python_min: "3.11"
 
 package:
@@ -8,11 +8,11 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pockit-optimal-control/pockit_optimal_control-${{ version }}.tar.gz
-  sha256: "88d83f3aa7b8a02a152a26174637e69343c7dddd6e3366818ce8fc66665fbcf0"
+  sha256: "afca9add67018522284d3bafdcad5996b0cfe8b13a43849a4e9cfb936e82a586"
 
 build:
   noarch: python
-  number: 1
+  number: 0
   script: python -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
